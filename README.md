@@ -2,7 +2,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/hugo-roberto-de-oliveira)
 [![GitHub](https://img.shields.io/badge/GitHub-oligonauta-black?logo=github)](https://github.com/oligonauta)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Datacamp-green)](https://datacamp.com/portfolio/HugoOliveira)
 
 ## 👋 Sobre mim
 
