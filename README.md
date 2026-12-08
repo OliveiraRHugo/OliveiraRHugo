@@ -3,12 +3,9 @@
 **Engenheiro Analítico (Analytics Engineer) | Analista de Governança e Qualidade de Dados**
 
 <p>
-  <a href="https://linkedin.com/in/hugo-roberto-de-oliveira" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:oliveira.r.hugo@outlook.com">
-    <img src="https://img.shields.io/badge/Email-oliveira.r.hugo%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://linkedin.com/in/hugo-roberto-de-oliveira" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:oliveira.r.hugo@outlook.com"><img src="https://img.shields.io/badge/Email-oliveira.r.hugo%40outlook.com-0078D4?style=flat&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/OliveiraRHugo/recife-samu-analytics" target="_blank"><img src="https://img.shields.io/badge/Projeto_Destaque-SAMU--192_Recife-10B981?style=flat&logo=github&logoColor=white" alt="Projeto SAMU-192" /></a>
 </p>
 
 ## 👋 Sobre mim
