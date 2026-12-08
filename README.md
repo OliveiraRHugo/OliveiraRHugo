@@ -1,39 +1,50 @@
-# Hugo Oliveira
+# Hugo Roberto de Oliveira
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/hugo-roberto-de-oliveira)
+**Engenheiro Analítico (Analytics Engineer) | Analista de Governança e Qualidade de Dados**
+
+[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://linkedin.com/in/hugo-roberto-de-oliveira)
+[[https://img.shields.io/badge/Email-oliveira.r.hugo%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white]](mailto:oliveira.r.hugo@outlook.com)
 
 ## 👋 Sobre mim
 
-Sou **Analista de Dados** com 3 anos de experiência em projetos de BI e análise de dados. Adoro discutir processos e descobrir oportunidades e pontos de melhoria através dos dados, especialmente nas áreas da **saúde, da gestão de pessoas, e da educação**.
+Engenheiro Analítico e Analista de Governança de Dados com **5 anos de experiência** em **Qualidade de Dados (Data Quality)**, **Governança (DAMA-DMBOK)**, modelagem e construção de pipelines em nuvem e ambientes regulados (**Saúde/SUS** e **Gestão Pública**).
 
-- 📊 Construção e monitoramento de KPIs estratégicos
-- 🗂️ Desenvolvimento de Data Warehouse, automação de relatórios, e dashboards
-- 💡 Cultura data-driven, storytelling e decisão baseada em dados
+- 🛡️ **Governança & LGPD:** catalogação de metadados, linhagem de dados (*data lineage*), adequação à LGPD e estruturação de **Single Source of Truth (SSOT)** (redução de **20% no retrabalho** na gestão pública educacional).
+- ✅ **Data Quality como Código:** definição de regras de negócio, contratos de dados e testes automatizados (`dbt tests`) para diagnóstico e tratamento de inconsistências (redução de **15% no tempo de espera** em ambiente hospitalar SUS).
+- 📊 **Analytics & Produtos de Dados:** integração ponta a ponta entre engenharia e negócio, apoiando desde painéis executivos até **+15 artigos científicos publicados**.
 
-## 🛠️ Principais Habilidades
+## 🚀 Projeto em Destaque
 
-- **Linguagens:** Python (pandas, matplotlib), R (tidyverse), SQL
-- **Ferramentas:** Power BI, Google Looker Studio, Pentaho Data Integration, Git
-- **Competências:** ETL, Data Warehousing, modelagem de dados, dashboards, análise estatística
-- **Soft Skills:** Trabalho em equipe, comunicação, feedback, metodologias ágeis, pensamento analítico
+### 🚑 [Plataforma Analítica e de Governança de Dados — SAMU-192 Recife (RMR)](https://github.com/OliveiraRHugo/recife-samu-analytics)
+Pipeline *end-to-end* sobre **1,72 milhão de ocorrências reais (2016–2026)** da API CKAN da Prefeitura do Recife, unindo ingestão idempotente mensal (`Python` + `dlt` + `Airflow` + `Docker`), modelagem Medalhão (`dbt Core` + `DuckDB`) com **Data Contracts (`enforced: true`)**, catálogo automatizado (**DAMA-DMBOK + LGPD/ECA**) e dashboard preditivo em `Streamlit`.
 
-## 📚 Formação e Certificações
+## 🛠️ Competências Técnicas
 
-- **Tecnólogo em Ciência de Dados** – Universidade Cruzeiro do Sul Virtual *(em andamento)*
-- **MBA em BI & Analytics** – FIAP *(2023-2024)*
-- **Bacharelado em Psicologia** – UNIFAFIRE *(2018-2022)*
-- **Certificações:** Data Analyst Associate, SQL Associate, Google BI, Google Data Analytics
+- **Data Quality & Governança:** `dbt tests`, Data Contracts, DAMA-DMBOK, LGPD, Catálogo de Metadados, Linhagem de Dados, Single Source of Truth (SSOT).
+- **Linguagens & Processamento:** SQL (Avançado), Python (Core, Pandas, Pydantic), PySpark, R (`tidyverse`).
+- **Cloud & Plataformas de Dados:** Microsoft Azure, Databricks, Google BigQuery, DuckDB.
+- **Pipelines, Orquestração & Infra:** `dbt Core`, Apache Airflow, `dlt`, Pentaho Data Integration (PDI), Docker, Git / GitHub.
+- **BI, Analytics & Visualização:** Power BI, Looker Studio, Qlik Sense, Streamlit, Altair, Excel / Google Sheets.
 
-## 🌱 Em busca de
+## 📚 Formação Acadêmica
 
-Oportunidades para atuar como análise de dados, em especial no contexto de people analytics.
+- **Pós-graduação em Governança de Dados, IA Responsável e Gestão de Riscos** – UNIASSELVI *(2026–2027, em andamento)*
+- **MBA em BI & Analytics** – FIAP *(2023–2024)*
+- **Tecnólogo em Ciência de Dados** – Universidade Cruzeiro do Sul *(2024–atual)*
+- **Bacharelado em Psicologia** – UNIFAFIRE *(2018–2022)*
 
----
+## 🏆 Certificações
 
-> **Contato:** oliveira.r.hugo@outlook.com | Recife, PE
+- **Data Governance Practitioner** – Carlos Caldo *(2026)*
+- **Carreira em Governança de Dados** – Alura *(2026)*
+- **Data Engineer Associate** *(2025)* & **Data Analyst Associate** *(2025)*
+- **Google Business Intelligence** *(2023)* & **Google Data Analytics** *(2021)*
 
----
+## 🌐 Idiomas e Localização
+
+- **Idiomas:** Português (Nativo) | Inglês (Avançado — *Business Communication*)
+- **Localização:** Recife, PE | **Contato:** `oliveira.r.hugo@outlook.com`
 
 <!--
-Palavras-chave para recrutadores: Data Analyst, BI, Analytics, Python, Power BI, SQL, Machine Learning, Dashboards, ETL, Data Warehousing, Cultura Data-Driven, Automação, People Analytics, Storytelling, Saúde, Educação, Gestão de Pessoas, Google Data Analytics, Git, Qlik Sense, R, Metodologias Ágeis.
+Palavras-chave para recrutadores: Analytics Engineer, Data Governance, Data Quality, Governança de Dados, Qualidade de Dados, DAMA-DMBOK, LGPD, Single Source of Truth, SSOT, dbt Core, dbt tests, Data Contracts, Data Lineage, Data Catalog, Apache Airflow, Python, PySpark, SQL Avançado, DuckDB, Azure, Databricks, Google BigQuery, Power BI, Looker Studio, Qlik Sense, Pentaho Data Integration, Docker, Git, Saúde, SUS, Gestão Pública, People Analytics.
 -->
